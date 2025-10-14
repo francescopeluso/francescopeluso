@@ -2,9 +2,9 @@
 
 ## 👋 Hi there, I'm Francesco!
 
-🎓 I'm currently pursuing a **B.Sc. in Computer Engineering** at the [University of Salerno](https://www.unisa.it).  
+🎓 I'm a **M.Sc. student in Computer Engineering ("Artificial Intelligence & Intelligent Robotics" track)** at the [University of Salerno](https://www.unisa.it).  
 💻 I'm a **Full-Stack Developer** at [Considera SRL](https://www.considera.it), working with modern web technologies.  
-🧠 I'm curious about **Artificial Intelligence**, **Machine Learning**, and building systems that could make a difference.  
+🧠 I'm curious about **Artificial Intelligence**, **Data Science**, **Machine Learning**, and building systems that could make a difference.  
 🧒 Passionate about computer sciences since I was a kid.  
 🎧 I love music, films, and thoughtful design - "simplicity is the ultimate sophistication".  
 
