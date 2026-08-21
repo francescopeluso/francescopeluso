@@ -1,36 +1,12 @@
-<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExODc5bnNjdm8xMW52bnZvbnczeTF4N20xa3duemtqaWFudG90Ym12eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xTiIzJSKB4l7xTouE8/giphy.gif" width="1000"/>
-
-## 👋 Hi there, I'm Francesco!
-
-🎓 I'm a **M.Sc. student in Computer Engineering ("Artificial Intelligence & Intelligent Robotics" track)** at the [University of Salerno](https://www.unisa.it).  
-💻 I'm a **Full-Stack Developer** at [Considera SRL](https://www.considera.it), working with modern web technologies.  
-🧠 I'm curious about **Artificial Intelligence**, **Data Science**, **Machine Learning**, and building systems that could make a difference.  
-🧒 Passionate about computer sciences since I was a kid.  
-🎧 I love music, films, and thoughtful design - "simplicity is the ultimate sophistication".  
-
----
-
-## 🚀 Tech & Tools I Use Daily
-
-![My Skills](https://skillicons.dev/icons?i=c,java,python,js,ts,nextjs,react,php,postgres,docker,linux,git,vscode,postman)
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=francescopeluso&show_icons=true&theme=tokyonight&count_private=true" height="240px"/>
-  <img src='https://github-readme-stats.vercel.app/api/top-langs/?username=francescopeluso&theme=tokyonight&show_icons=true' height="240px"/>
+
+<img src="./assets/terminal.svg" width="100%" alt="francescopeluso — M.Sc. Computer Engineering student @ University of Salerno (AI and Intelligent Robotics track). Developer, AI tinkerer, music addicted.">
+
+<br><br>
+
+[![website](https://img.shields.io/badge/website-francescopeluso.xyz-000000?style=flat-square&logo=firefoxbrowser&logoColor=00ff9c)](https://www.francescopeluso.xyz)
+[![linkedin](https://img.shields.io/badge/linkedin-francescopeluso04-000000?style=flat-square&logo=linkedin&logoColor=00ff9c)](https://linkedin.com/in/francescopeluso04)
+[![reddit](https://img.shields.io/badge/reddit-ThatsFrankie-000000?style=flat-square&logo=reddit&logoColor=00ff9c)](https://reddit.com/u/ThatsFrankie)
+[![resume](https://img.shields.io/badge/resume-pdf-000000?style=flat-square&logo=readdotcv&logoColor=00ff9c)](https://drive.google.com/file/d/1Z8OG1Du7OYnhpZW9pyCHdMU8PPHt17kM/view?usp=sharing)
+
 </div>
-
----
-
-## ☕ Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/francescopeluso04) 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blueviolet?style=for-the-badge&logo=vercel)](https://francescopeluso.xyz)  
-
----
-
-> “The best way to predict the future is to invent it.”  
-> \- **Alan Kay**
