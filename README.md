@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/terminal.svg" width="100%" alt="francescopeluso — M.Sc. Computer Engineering student @ University of Salerno (AI and Intelligent Robotics track). Developer, AI tinkerer, music addicted.">
+<img src="./terminal.svg" width="100%" alt="francescopeluso — M.Sc. Computer Engineering student @ University of Salerno (AI and Intelligent Robotics track). Developer, AI tinkerer, music addicted.">
 
 <br><br>
 
