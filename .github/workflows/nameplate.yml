@@ -1,0 +1,23 @@
+name: nameplate
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 * * * *"   # a new banner every hour
+permissions:
+  contents: write
+jobs:
+  banners:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: federicobrancasi/nameplate@v1
+        with:
+          name: Francesco Peluso
+          role: M.Sc. student in Computer Engineering & Artificial Intelligence @ University of Salerno
+          links: |
+            GitHub | https://github.com/francescopeluso
+            LinkedIn | https://linkedin.com/in/francescopeluso04
+            Website | https://francescopeluso.xyz
+            Email | mailto:francesco.peluso04@gmail.com
+          designs: murmuration
+          rotate: false
