@@ -1,0 +1,62 @@
+{
+  "generator": "nameplate",
+  "version": "76b695ccfccf",
+  "name": "Francesco Peluso",
+  "role": "M.Sc. student in Computer Engineering & Artificial Intelligence @ University of Salerno",
+  "before": "",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/francescopeluso",
+      "kind": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/francescopeluso04",
+      "kind": "linkedin"
+    },
+    {
+      "label": "Website",
+      "url": "https://francescopeluso.xyz",
+      "kind": "website"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:francesco.peluso04@gmail.com",
+      "kind": "email"
+    }
+  ],
+  "banners": [
+    {
+      "design": "murmuration",
+      "title": "Murmuration",
+      "dark": "murmuration/dark.svg",
+      "light": "murmuration/light.svg",
+      "width": 846,
+      "height": 465,
+      "fluid": false,
+      "bytes": {
+        "dark": 2678555,
+        "light": 2679742
+      },
+      "links": [
+        {
+          "dark": "murmuration/links/0-dark.svg",
+          "light": "murmuration/links/0-light.svg"
+        },
+        {
+          "dark": "murmuration/links/1-dark.svg",
+          "light": "murmuration/links/1-light.svg"
+        },
+        {
+          "dark": "murmuration/links/2-dark.svg",
+          "light": "murmuration/links/2-light.svg"
+        },
+        {
+          "dark": "murmuration/links/3-dark.svg",
+          "light": "murmuration/links/3-light.svg"
+        }
+      ]
+    }
+  ]
+}
